@@ -1,0 +1,2 @@
+zensical>=0.0.17
+json-schema-for-humans>=0.44.0

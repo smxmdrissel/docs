@@ -1,6 +1,13 @@
 # dependencies (bun install)
 node_modules
 tools/node_modules
+
+# Python virtual environment
+.venv
+venv
+env
+*.pyc
+__pycache__/
 # output
 out
 dist
@@ -35,4 +42,3 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # Finder (MacOS) folder config
 .DS_Store
-
